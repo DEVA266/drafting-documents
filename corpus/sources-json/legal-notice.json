@@ -1,0 +1,186 @@
+{
+  "doc_type": "legal_notice",
+  "display_name": "Legal Notice",
+  "total_sources": 16,
+  "categories": [
+    {
+      "category": "cheque_bounce",
+      "display_name": "Cheque Bounce",
+      "description": "Demand notice under Section 138 NI Act",
+      "sources": [
+        {
+          "id": "ln_cb_01",
+          "title": "Advocates Club — Cheque Bounce Legal Demand Notice",
+          "source_name": "Advocates Club",
+          "url": "https://advocatesclub.in/legal-drafts-samples/cheque-bounce/legal-demand-notice/",
+          "format": "web",
+          "sample_provided": false
+        },
+        {
+          "id": "ln_cb_02",
+          "title": "Vakiltech — Legal Notice Format India (2026)",
+          "source_name": "Vakiltech",
+          "url": "https://vakiltech.in/blogs/legal-notice-format-india#cheque-bounce-format",
+          "format": "pdf",
+          "sample_provided": true
+        },
+        {
+          "id": "ln_cb_03",
+          "title": "LawCentral — Free Legal Notice Generator Online India",
+          "source_name": "LawCentral",
+          "url": "https://lawcentral.ai/legal-notice",
+          "format": "pdf",
+          "sample_provided": true
+        },
+        {
+          "id": "ln_cb_04",
+          "title": "GetNyay — Cheque Bounce Notice (Section 138 Format & Guide)",
+          "source_name": "GetNyay",
+          "url": "https://getnyay.in/cheque-bounce-notice",
+          "format": "web",
+          "sample_provided": false
+        }
+      ]
+    },
+    {
+      "category": "tenant_eviction",
+      "display_name": "Tenant Eviction",
+      "description": "Notice to vacate rented premises",
+      "sources": [
+        {
+          "id": "ln_te_01",
+          "title": "Scribd — Notice of Ejectment of Tenant",
+          "source_name": "Scribd",
+          "url": "https://www.scribd.com/document/455671759/NOTICE-OF-EJECTMENT-OF-TENANT#page=2",
+          "format": "pdf",
+          "sample_provided": false
+        },
+        {
+          "id": "ln_te_02",
+          "title": "Law General / LawCentral — Eviction/Vacation of Premises Notice",
+          "source_name": "Law General / LawCentral",
+          "url": null,
+          "format": "pdf",
+          "sample_provided": true
+        },
+        {
+          "id": "ln_te_03",
+          "title": "Vakiltech — Tenant Eviction Legal Notice Format",
+          "source_name": "Vakiltech",
+          "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-tenant-eviction.webp",
+          "format": "webp",
+          "sample_provided": false
+        }
+      ]
+    },
+    {
+      "category": "money_recovery",
+      "display_name": "Money Recovery",
+      "description": "Demand for repayment of dues",
+      "sources": [
+        {
+          "id": "ln_mr_01",
+          "title": "Vakiltech — Money Recovery Legal Notice Format",
+          "source_name": "Vakiltech",
+          "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-money-recovery.webp",
+          "format": "webp",
+          "sample_provided": false
+        },
+        {
+          "id": "ln_mr_02",
+          "title": "Scribd — Legal Notice for Breach of Contract / Money Recovery",
+          "source_name": "Scribd",
+          "url": "https://www.scribd.com/document/919977241/legal-notice-rugs",
+          "format": "pdf",
+          "sample_provided": false
+        }
+      ]
+    },
+    {
+      "category": "property_dispute",
+      "display_name": "Property Dispute",
+      "description": "Notice regarding property rights/encroachment",
+      "sources": [
+        {
+          "id": "ln_pd_01",
+          "title": "Scribd — Legal Notice for Land Encroachment",
+          "source_name": "Scribd",
+          "url": "https://www.scribd.com/document/835995000/Legal-Notice-Encroachment",
+          "format": "pdf",
+          "sample_provided": false
+        },
+        {
+          "id": "ln_pd_02",
+          "title": "LawCentral — Cease and Desist from Unlawful Interference in Property Rights",
+          "source_name": "LawCentral",
+          "url": "https://lawcentral.ai/legal-notice",
+          "format": "pdf",
+          "sample_provided": true
+        }
+      ]
+    },
+    {
+      "category": "salary_non_payment",
+      "display_name": "Salary Non-Payment",
+      "description": "Notice to employer for unpaid wages",
+      "sources": [
+        {
+          "id": "ln_sn_01",
+          "title": "Vakiltech — Unpaid Salary Legal Notice Format",
+          "source_name": "Vakiltech",
+          "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-unpaid-salary.webp",
+          "format": "webp",
+          "sample_provided": false
+        },
+        {
+          "id": "ln_sn_02",
+          "title": "LawCentral — Recovery of Outstanding Salary and Employment Dues",
+          "source_name": "LawCentral",
+          "url": "https://lawcentral.ai/legal-notice",
+          "format": "pdf",
+          "sample_provided": true
+        }
+      ]
+    },
+    {
+      "category": "defamation",
+      "display_name": "Defamation",
+      "description": "Notice for defamatory statements",
+      "sources": [
+        {
+          "id": "ln_df_01",
+          "title": "Vakiltech — Defamation Legal Notice Format",
+          "source_name": "Vakiltech",
+          "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-defamation.webp",
+          "format": "webp",
+          "sample_provided": false
+        }
+      ]
+    },
+    {
+      "category": "general_notice",
+      "display_name": "General Notice",
+      "description": "Custom legal notice for any dispute (including Consumer Complaint and Breach of Contract)",
+      "sources": [
+        {
+          "id": "ln_gn_01",
+          "title": "Vakiltech — Consumer Complaint Legal Notice Format",
+          "sub_category": "consumer_complaint",
+          "source_name": "Vakiltech",
+          "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-consumer-complaint.webp",
+          "format": "webp",
+          "sample_provided": false
+        },
+        {
+          "id": "ln_gn_02",
+          "title": "Vakiltech — Breach of Contract Legal Notice Format",
+          "sub_category": "breach_of_contract",
+          "source_name": "Vakiltech",
+          "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-breach-of-contract.webp",
+          "format": "webp",
+          "sample_provided": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# Legal Notice — Collected Sources
+
+**Total Sources:** 16  
+**Categories:** 7
+
+## Summary by Category
+
+| Category | Description | Count | PDF Drafts Provided |
+| --- | --- | :---: | :---: |
+| Cheque Bounce | Demand notice under Section 138 NI Act | 4 | 2 |
+| Tenant Eviction | Notice to vacate rented premises | 3 | 1 |
+| Money Recovery | Demand for repayment of dues | 2 | 0 |
+| Property Dispute | Notice regarding property rights/encroachment | 2 | 1 |
+| Salary Non-Payment | Notice to employer for unpaid wages | 2 | 1 |
+| Defamation | Notice for defamatory statements | 1 | 0 |
+| General Notice | Custom legal notice for any dispute (Consumer Complaint, Breach of Contract) | 2 | 0 |
+
+---
+
+## All Sources
+
+| ID | Category | Sub-Category | Source Name | Title | Format | Sample Provided | URL |
+| --- | --- | --- | --- | --- | --- | :---: | --- |
+| `ln_cb_01` | Cheque Bounce | — | Advocates Club | Advocates Club — Cheque Bounce Legal Demand Notice | web | No | https://advocatesclub.in/legal-drafts-samples/cheque-bounce/legal-demand-notice/ |
+| `ln_cb_02` | Cheque Bounce | — | Vakiltech | Vakiltech — Legal Notice Format India (2026) | pdf | Yes | https://vakiltech.in/blogs/legal-notice-format-india#cheque-bounce-format |
+| `ln_cb_03` | Cheque Bounce | — | LawCentral | LawCentral — Free Legal Notice Generator Online India | pdf | Yes | https://lawcentral.ai/legal-notice |
+| `ln_cb_04` | Cheque Bounce | — | GetNyay | GetNyay — Cheque Bounce Notice (Section 138 Format & Guide) | web | No | https://getnyay.in/cheque-bounce-notice |
+| `ln_te_01` | Tenant Eviction | — | Scribd | Scribd — Notice of Ejectment of Tenant | pdf | No | https://www.scribd.com/document/455671759/NOTICE-OF-EJECTMENT-OF-TENANT#page=2 |
+| `ln_te_02` | Tenant Eviction | — | Law General / LawCentral | Law General / LawCentral — Eviction/Vacation of Premises Notice | pdf | Yes | *Not provided (PDF uploaded directly)* |
+| `ln_te_03` | Tenant Eviction | — | Vakiltech | Vakiltech — Tenant Eviction Legal Notice Format | webp | No | https://vakiltech.in/legal-notice-formats/legal-notice-format-tenant-eviction.webp |
+| `ln_mr_01` | Money Recovery | — | Vakiltech | Vakiltech — Money Recovery Legal Notice Format | webp | No | https://vakiltech.in/legal-notice-formats/legal-notice-format-money-recovery.webp |
+| `ln_mr_02` | Money Recovery | — | Scribd | Scribd — Legal Notice for Breach of Contract / Money Recovery | pdf | No | https://www.scribd.com/document/919977241/legal-notice-rugs |
+| `ln_pd_01` | Property Dispute | — | Scribd | Scribd — Legal Notice for Land Encroachment | pdf | No | https://www.scribd.com/document/835995000/Legal-Notice-Encroachment |
+| `ln_pd_02` | Property Dispute | — | LawCentral | LawCentral — Cease and Desist from Unlawful Interference in Property Rights | pdf | Yes | https://lawcentral.ai/legal-notice |
+| `ln_sn_01` | Salary Non-Payment | — | Vakiltech | Vakiltech — Unpaid Salary Legal Notice Format | webp | No | https://vakiltech.in/legal-notice-formats/legal-notice-format-unpaid-salary.webp |
+| `ln_sn_02` | Salary Non-Payment | — | LawCentral | LawCentral — Recovery of Outstanding Salary and Employment Dues | pdf | Yes | https://lawcentral.ai/legal-notice |
+| `ln_df_01` | Defamation | — | Vakiltech | Vakiltech — Defamation Legal Notice Format | webp | No | https://vakiltech.in/legal-notice-formats/legal-notice-format-defamation.webp |
+| `ln_gn_01` | General Notice | Consumer Complaint | Vakiltech | Vakiltech — Consumer Complaint Legal Notice Format | webp | No | https://vakiltech.in/legal-notice-formats/legal-notice-format-consumer-complaint.webp |
+| `ln_gn_02` | General Notice | Breach of Contract | Vakiltech | Vakiltech — Breach of Contract Legal Notice Format | webp | No | https://vakiltech.in/legal-notice-formats/legal-notice-format-breach-of-contract.webp |
