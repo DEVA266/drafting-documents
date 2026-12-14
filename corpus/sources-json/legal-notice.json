@@ -14,7 +14,8 @@
           "source_name": "Advocates Club",
           "url": "https://advocatesclub.in/legal-drafts-samples/cheque-bounce/legal-demand-notice/",
           "format": "web",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         },
         {
           "id": "ln_cb_02",
@@ -22,7 +23,8 @@
           "source_name": "Vakiltech",
           "url": "https://vakiltech.in/blogs/legal-notice-format-india#cheque-bounce-format",
           "format": "pdf",
-          "sample_provided": true
+          "sample_provided": true,
+          "local_file": "corpus/legal-notice/cheque-bounce/ln_cb_02_vakiltech.pdf"
         },
         {
           "id": "ln_cb_03",
@@ -30,7 +32,8 @@
           "source_name": "LawCentral",
           "url": "https://lawcentral.ai/legal-notice",
           "format": "pdf",
-          "sample_provided": true
+          "sample_provided": true,
+          "local_file": "corpus/legal-notice/cheque-bounce/ln_cb_03_lawcentral.pdf"
         },
         {
           "id": "ln_cb_04",
@@ -38,7 +41,8 @@
           "source_name": "GetNyay",
           "url": "https://getnyay.in/cheque-bounce-notice",
           "format": "web",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         }
       ]
     },
@@ -53,7 +57,8 @@
           "source_name": "Scribd",
           "url": "https://www.scribd.com/document/455671759/NOTICE-OF-EJECTMENT-OF-TENANT#page=2",
           "format": "pdf",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         },
         {
           "id": "ln_te_02",
@@ -61,7 +66,8 @@
           "source_name": "Law General / LawCentral",
           "url": null,
           "format": "pdf",
-          "sample_provided": true
+          "sample_provided": true,
+          "local_file": "corpus/legal-notice/tenant-eviction/ln_te_02_lawcentral.pdf"
         },
         {
           "id": "ln_te_03",
@@ -69,7 +75,8 @@
           "source_name": "Vakiltech",
           "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-tenant-eviction.webp",
           "format": "webp",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         }
       ]
     },
@@ -84,7 +91,8 @@
           "source_name": "Vakiltech",
           "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-money-recovery.webp",
           "format": "webp",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         },
         {
           "id": "ln_mr_02",
@@ -92,7 +100,8 @@
           "source_name": "Scribd",
           "url": "https://www.scribd.com/document/919977241/legal-notice-rugs",
           "format": "pdf",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         }
       ]
     },
@@ -107,7 +116,8 @@
           "source_name": "Scribd",
           "url": "https://www.scribd.com/document/835995000/Legal-Notice-Encroachment",
           "format": "pdf",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         },
         {
           "id": "ln_pd_02",
@@ -115,7 +125,8 @@
           "source_name": "LawCentral",
           "url": "https://lawcentral.ai/legal-notice",
           "format": "pdf",
-          "sample_provided": true
+          "sample_provided": true,
+          "local_file": "corpus/legal-notice/property-dispute/ln_pd_02_lawcentral.pdf"
         }
       ]
     },
@@ -130,7 +141,8 @@
           "source_name": "Vakiltech",
           "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-unpaid-salary.webp",
           "format": "webp",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         },
         {
           "id": "ln_sn_02",
@@ -138,7 +150,8 @@
           "source_name": "LawCentral",
           "url": "https://lawcentral.ai/legal-notice",
           "format": "pdf",
-          "sample_provided": true
+          "sample_provided": true,
+          "local_file": "corpus/legal-notice/salary-non-payment/ln_sn_02_lawcentral.pdf"
         }
       ]
     },
@@ -153,7 +166,8 @@
           "source_name": "Vakiltech",
           "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-defamation.webp",
           "format": "webp",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         }
       ]
     },
@@ -169,7 +183,8 @@
           "source_name": "Vakiltech",
           "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-consumer-complaint.webp",
           "format": "webp",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         },
         {
           "id": "ln_gn_02",
@@ -178,7 +193,8 @@
           "source_name": "Vakiltech",
           "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-breach-of-contract.webp",
           "format": "webp",
-          "sample_provided": false
+          "sample_provided": false,
+          "local_file": null
         }
       ]
     }
