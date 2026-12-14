@@ -1,6 +1,6 @@
 # Legal Notice — Collected Sources
 
-**Total Sources:** 16  
+**Total Sources:** 17  
 **Categories:** 7
 
 ## Summary by Category
@@ -13,7 +13,7 @@
 | Property Dispute | Notice regarding property rights/encroachment | 2 | 1 |
 | Salary Non-Payment | Notice to employer for unpaid wages | 2 | 1 |
 | Defamation | Notice for defamatory statements | 1 | 0 |
-| General Notice | Custom legal notice for any dispute (Consumer Complaint, Breach of Contract) | 2 | 0 |
+| General Notice | Custom legal notice for any dispute (General, Consumer Complaint, Breach of Contract) | 3 | 1 |
 
 ---
 
@@ -37,3 +37,4 @@
 | `ln_df_01` | Defamation | — | Vakiltech | Vakiltech — Defamation Legal Notice Format | webp | — | https://vakiltech.in/legal-notice-formats/legal-notice-format-defamation.webp |
 | `ln_gn_01` | General Notice | Consumer Complaint | Vakiltech | Vakiltech — Consumer Complaint Legal Notice Format | webp | — | https://vakiltech.in/legal-notice-formats/legal-notice-format-consumer-complaint.webp |
 | `ln_gn_02` | General Notice | Breach of Contract | Vakiltech | Vakiltech — Breach of Contract Legal Notice Format | webp | — | https://vakiltech.in/legal-notice-formats/legal-notice-format-breach-of-contract.webp |
+| `ln_gn_03` | General Notice | General | LegalRepublic.in | LegalRepublic.in — General Legal Notice Template | pdf | [ln_gn_03_legalrepublic.pdf](../legal-notice/general-notice/ln_gn_03_legalrepublic.pdf) | https://www.legalrepublic.in/templates/everyday-law/legal-notice-general.pdf |

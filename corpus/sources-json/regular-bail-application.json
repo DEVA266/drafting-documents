@@ -1,0 +1,57 @@
+{
+  "doc_type": "regular_bail_application",
+  "display_name": "Regular Bail Application",
+  "total_sources": 5,
+  "sources": [
+    {
+      "id": "rba_01",
+      "title": "Regular Bail Application under Section 480 / 483 BNSS (Magistrate & Sessions)",
+      "scope": "Includes mandatory Section 480(3) conditions, Public Prosecutor notice triggers for 7+ year offences, and applicant verification",
+      "source_type": "Practitioner Template (GetNyay)",
+      "url": "https://getnyay.in/templates/bail-application-en",
+      "format": "web",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "rba_02",
+      "title": "Official Court Bail Bond & Surety Affidavit (Form No. 45)",
+      "scope": "Statutory post-grant bail bond and surety solvency affidavit hosted on the official eCourts portal",
+      "source_type": "Official Court Portal (eCourts India)",
+      "url": "https://ecourts.gov.in/ecourts_home/forms/Form%20No%2045%20Bail%20Bond_0.pdf",
+      "format": "pdf",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "rba_03",
+      "title": "Court Registry Bail Application Particulars & Metadata Pro-Forma",
+      "scope": "Standard criminal court cover sheet capturing FIR details, custody date, trial court, interim bail history, and prior bail orders",
+      "source_type": "Law School / Legal Aid Clinic Pro-Forma (Lloyd Law College LTAC)",
+      "url": "https://ltac.lloydlawcollege.edu.in/pdf/bail-performa.pdf",
+      "format": "pdf",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "rba_04",
+      "title": "Sessions Court Regular Bail Petition (Section 439 CrPC / 483 BNSS Equivalent)",
+      "scope": "Standard Sessions Court drafting structure covering clean antecedents, non-requirement of custodial interrogation, and non-tampering undertakings",
+      "source_type": "Practitioner Draft (Scribd)",
+      "url": "https://www.scribd.com/document/633439495/bail-petition-for-DISTRICT-COURT-439-REGULAR",
+      "format": "pdf",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "rba_05",
+      "title": "Magistrate Court Regular Bail Application (Section 437 CrPC / 480 BNSS Equivalent)",
+      "scope": "Standard JMFC/MM bail format with civil-dispute defence grounds, root-in-society averments, and formal prayer",
+      "source_type": "Practitioner Template (LawRato)",
+      "url": "https://lawrato.com/legal-documents/criminal-legal-forms/bail-application-format-78",
+      "format": "web",
+      "sample_provided": false,
+      "local_file": null
+    }
+  ]
+}

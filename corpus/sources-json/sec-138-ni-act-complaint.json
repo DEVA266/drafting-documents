@@ -1,0 +1,67 @@
+{
+  "doc_type": "sec_138_ni_act_complaint",
+  "display_name": "Section 138 NI Act Complaint",
+  "total_sources": 6,
+  "sources": [
+    {
+      "id": "ni138_01",
+      "title": "Pro-Forma Complaint under Section 142 r/w Section 138 NI Act (Partnership Firm)",
+      "scope": "Complete court pleading before Metropolitan Magistrate including Cause of Action timeline, Prayer, and Verified Affidavit",
+      "source_type": "Practitioner Pro-Forma PDF (CloudFront Legal Repository)",
+      "url": "https://d32b5joreyushd.cloudfront.net/media/subcategorysampledocument/2019-02-04_135443.2176590000.pdf",
+      "format": "pdf",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "ni138_02",
+      "title": "Section 138 & 142 NI Act Complaint (Company & Vicarious Liability u/s 141)",
+      "scope": "Includes Section 142(2)(a) territorial jurisdiction pleading, Section 141 director liability clause, and Section 145 affidavit verification",
+      "source_type": "Practitioner Template (VakeelSaathi)",
+      "url": "https://academy.vakeelsaathi.com/formats/cheque-bounce-complaint-format",
+      "format": "web",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "ni138_03",
+      "title": "Section 138 NI Act Complaint with Section 143A Interim Compensation Prayer",
+      "scope": "Structured pleading invoking statutory presumptions under Sections 118 & 139 NI Act plus annexure checklist",
+      "source_type": "Practitioner Template (LawCrafters)",
+      "url": "https://lawcrafters.ai/templates/cheque-bounce-complaint-format-section-138",
+      "format": "web",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "ni138_04",
+      "title": "Complete Section 138 Court Filing Bundle (Friendly Loan – Rs. 12.5 Lakh)",
+      "scope": "Full practitioner filing set containing Memo of Parties, Complaint, List of Documents, List of Witnesses (Bank & Postal officials), and Evidence by Way of Affidavit",
+      "source_type": "Court Filing Upload (Scribd)",
+      "url": "https://www.scribd.com/document/464937057/COMPLAINT-US-138-NI-ACT",
+      "format": "pdf",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "ni138_05",
+      "title": "CMM Tis Hazari Section 138 NI Act Filing Pack with Pre-Summoning Evidence",
+      "scope": "Real Delhi District Court bundle with Index, Complaint, List of Documents, List of Witnesses, and Pre-Summoning Evidence Affidavit",
+      "source_type": "Court Filing Upload (Scribd)",
+      "url": "https://www.scribd.com/document/731542689/Format-of-application-under-section-138-N-I-Act",
+      "format": "pdf",
+      "sample_provided": false,
+      "local_file": null
+    },
+    {
+      "id": "ni138_06",
+      "title": "CMM Saket Court Bank Loan Dishonour Complaint (Sec. 138 & 142 NI Act)",
+      "scope": "Institutional auto-loan EMI cheque bounce complaint filed before Chief Metropolitan Magistrate, South East Delhi",
+      "source_type": "Court Filing Upload (Scribd)",
+      "url": "https://www.scribd.com/document/963327120/Draft-of-Complaint-Under-Sec-138-Ni-Act",
+      "format": "pdf",
+      "sample_provided": false,
+      "local_file": null
+    }
+  ]
+}

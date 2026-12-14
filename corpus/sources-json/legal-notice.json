@@ -1,7 +1,7 @@
 {
   "doc_type": "legal_notice",
   "display_name": "Legal Notice",
-  "total_sources": 16,
+  "total_sources": 17,
   "categories": [
     {
       "category": "cheque_bounce",
@@ -195,6 +195,16 @@
           "format": "webp",
           "sample_provided": false,
           "local_file": null
+        },
+        {
+          "id": "ln_gn_03",
+          "title": "LegalRepublic.in — General Legal Notice Template",
+          "sub_category": "general",
+          "source_name": "LegalRepublic.in",
+          "url": "https://www.legalrepublic.in/templates/everyday-law/legal-notice-general.pdf",
+          "format": "pdf",
+          "sample_provided": true,
+          "local_file": "corpus/legal-notice/general-notice/ln_gn_03_legalrepublic.pdf"
         }
       ]
     }
