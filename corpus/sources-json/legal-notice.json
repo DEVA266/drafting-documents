@@ -24,7 +24,7 @@
           "url": "https://vakiltech.in/blogs/legal-notice-format-india#cheque-bounce-format",
           "format": "pdf",
           "sample_provided": true,
-          "local_file": "corpus/legal-notice/cheque-bounce/ln_cb_02_vakiltech.pdf"
+          "local_file": "corpus/PDF-sources/cheque-bounce/ln_cb_02_vakiltech.pdf"
         },
         {
           "id": "ln_cb_03",
@@ -33,7 +33,7 @@
           "url": "https://lawcentral.ai/legal-notice",
           "format": "pdf",
           "sample_provided": true,
-          "local_file": "corpus/legal-notice/cheque-bounce/ln_cb_03_lawcentral.pdf"
+          "local_file": "corpus/PDF-sources/cheque-bounce/ln_cb_03_lawcentral.pdf"
         },
         {
           "id": "ln_cb_04",
@@ -67,7 +67,7 @@
           "url": null,
           "format": "pdf",
           "sample_provided": true,
-          "local_file": "corpus/legal-notice/tenant-eviction/ln_te_02_lawcentral.pdf"
+          "local_file": "corpus/PDF-sources/tenant-eviction/ln_te_02_lawcentral.pdf"
         },
         {
           "id": "ln_te_03",
@@ -126,7 +126,7 @@
           "url": "https://lawcentral.ai/legal-notice",
           "format": "pdf",
           "sample_provided": true,
-          "local_file": "corpus/legal-notice/property-dispute/ln_pd_02_lawcentral.pdf"
+          "local_file": "corpus/PDF-sources/property-dispute/ln_pd_02_lawcentral.pdf"
         }
       ]
     },
@@ -151,7 +151,7 @@
           "url": "https://lawcentral.ai/legal-notice",
           "format": "pdf",
           "sample_provided": true,
-          "local_file": "corpus/legal-notice/salary-non-payment/ln_sn_02_lawcentral.pdf"
+          "local_file": "corpus/PDF-sources/salary-non-payment/ln_sn_02_lawcentral.pdf"
         }
       ]
     },
@@ -204,7 +204,7 @@
           "url": "https://www.legalrepublic.in/templates/everyday-law/legal-notice-general.pdf",
           "format": "pdf",
           "sample_provided": true,
-          "local_file": "corpus/legal-notice/general-notice/ln_gn_03_legalrepublic.pdf"
+          "local_file": "corpus/PDF-sources/general-notice/ln_gn_03_legalrepublic.pdf"
         }
       ]
     }
