@@ -1,0 +1,395 @@
+{
+  "doc_type": "sec_138_ni_act_complaint",
+  "display_name": "Section 138 NI Act Complaint",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Negotiable Instruments Act, 1881 (Sections 118, 138, 139, 141, 142, 143, 143A, 145)",
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 (Sections 223, 395; formerly Sections 200, 357 CrPC)"
+  ],
+  "reference_sources": [
+    {
+      "id": "ni138_01",
+      "title": "Pro-Forma Complaint under Section 142 r/w Section 138 NI Act (Partnership Firm)",
+      "url": "https://d32b5joreyushd.cloudfront.net/media/subcategorysampledocument/2019-02-04_135443.2176590000.pdf"
+    },
+    {
+      "id": "ni138_02",
+      "title": "Section 138 & 142 NI Act Complaint (Company & Vicarious Liability u/s 141)",
+      "url": "https://academy.vakeelsaathi.com/formats/cheque-bounce-complaint-format"
+    },
+    {
+      "id": "ni138_03",
+      "title": "Section 138 NI Act Complaint with Section 143A Interim Compensation Prayer",
+      "url": "https://lawcrafters.ai/templates/cheque-bounce-complaint-format-section-138"
+    },
+    {
+      "id": "ni138_04",
+      "title": "Complete Section 138 Court Filing Bundle (Friendly Loan – Rs. 12.5 Lakh)",
+      "url": "https://www.scribd.com/document/464937057/COMPLAINT-US-138-NI-ACT"
+    },
+    {
+      "id": "ni138_05",
+      "title": "CMM Tis Hazari Section 138 NI Act Filing Pack with Pre-Summoning Evidence",
+      "url": "https://www.scribd.com/document/731542689/Format-of-application-under-section-138-N-I-Act"
+    },
+    {
+      "id": "ni138_06",
+      "title": "CMM Saket Court Bank Loan Dishonour Complaint (Sec. 138 & 142 NI Act)",
+      "url": "https://www.scribd.com/document/963327120/Draft-of-Complaint-Under-Sec-138-Ni-Act"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "court_and_case_header",
+      "order": 1,
+      "title": "Court Title & Case Particulars",
+      "required": true,
+      "must_contain": [
+        "Court designation (Judicial Magistrate First Class / Metropolitan Magistrate / Chief Judicial Magistrate) and place",
+        "Complaint Case No. and Year (left blank for registry numbering)",
+        "Police Station (if required by local court format)",
+        "Statutory provision header ('U/S: 138 r/w 142 of N.I. Act')"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "court_designation",
+        "court_place",
+        "complaint_case_no",
+        "complaint_year",
+        "police_station"
+      ],
+      "drafting_notes": "Centered court title at top; Complaint Case No. below."
+    },
+    {
+      "id": "memo_of_parties",
+      "order": 2,
+      "title": "Memo of Parties (Cause Title)",
+      "required": true,
+      "must_contain": [
+        "Complainant's full name, parentage/entity status, representative details (if company/firm), and complete address",
+        "'VERSUS' / 'Vs.' separator",
+        "Accused's full name, parentage/designation (proprietor/partner/director/company), and complete address"
+      ],
+      "mandatory_averments": [
+        "Complainant must be the payee or holder in due course of the cheque (Section 142(1)(a) NI Act).",
+        "If the accused is a company or partnership firm, the company/firm itself MUST be arrayed as Accused No. 1 before arraying directors/partners."
+      ],
+      "placeholders": [
+        "complainant_name",
+        "complainant_description",
+        "complainant_address",
+        "complainant_ar_name",
+        "accused_list"
+      ],
+      "drafting_notes": "In multi-accused or court-bundle filings, a separate Memo of Parties sheet is also included."
+    },
+    {
+      "id": "complaint_heading_and_opening",
+      "order": 3,
+      "title": "Complaint Heading & Formal Opening",
+      "required": true,
+      "must_contain": [
+        "Title: 'COMPLAINT UNDER SECTION 138 READ WITH SECTION 142 OF THE NEGOTIABLE INSTRUMENTS ACT, 1881'",
+        "Formal respectful opening ('MAY IT PLEASE YOUR WORSHIP' / 'The complainant respectfully submits as under:')"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [],
+      "drafting_notes": "Underlined/bold centered title followed by the opening line."
+    },
+    {
+      "id": "para_1_standing_and_relationship",
+      "order": 4,
+      "title": "Paragraph 1 — Standing, Authority & Relationship",
+      "required": true,
+      "must_contain": [
+        "Description of the complainant (individual / sole proprietorship / partnership firm / company) and the accused",
+        "Authorisation details if complainant is a company/firm/entity (Board Resolution, Authority Letter, or Power of Attorney)",
+        "Nature of business, loan, or contractual relationship between the parties"
+      ],
+      "mandatory_averments": [
+        "If filed by an authorised representative or Power of Attorney holder on behalf of a company/firm, expressly aver that the representative is duly authorised AND has personal knowledge of the transaction."
+      ],
+      "placeholders": [
+        "complainant_entity_details",
+        "ar_authorisation_details",
+        "party_relationship"
+      ],
+      "drafting_notes": "Numbered Paragraph 1."
+    },
+    {
+      "id": "para_2_debt_and_cheque_issuance",
+      "order": 5,
+      "title": "Paragraph 2 — Legally Enforceable Debt & Issuance of Cheque",
+      "required": true,
+      "must_contain": [
+        "Particulars of the underlying debt or liability (amount, date, invoice/agreement/loan details)",
+        "Exact cheque details: Cheque Number, Date, Amount (in figures and words), Drawee Bank and Branch",
+        "Statement that the cheque was issued in favour of the complainant towards discharge of the said debt/liability"
+      ],
+      "mandatory_averments": [
+        "Expressly aver that the cheque was issued in discharge (in whole or in part) of a legally enforceable debt or other liability."
+      ],
+      "placeholders": [
+        "liability_amount",
+        "liability_particulars",
+        "cheque_number",
+        "cheque_date",
+        "cheque_amount",
+        "drawee_bank_and_branch"
+      ],
+      "drafting_notes": "Numbered Paragraph 2 (may be split into two paragraphs: one for debt, one for cheque issuance)."
+    },
+    {
+      "id": "para_3_presentation_and_dishonour",
+      "order": 6,
+      "title": "Paragraph 3 — Presentation & Dishonour of Cheque",
+      "required": true,
+      "must_contain": [
+        "Name and branch of complainant's bank and account number where the cheque was presented for encashment",
+        "Exact date of presentation",
+        "Date of return/dishonour and exact reason quoted on the Bank Return Memo (e.g., 'Funds Insufficient', 'Account Closed', 'Payment Stopped by Drawer')",
+        "Date on which the complainant received the Return Memo / debit advice from the bank"
+      ],
+      "mandatory_averments": [
+        "Aver that the cheque was presented within its validity period (3 months from the date of issue).",
+        "State the exact date of receipt of the return memo/information of dishonour (essential to establish the 30-day statutory notice timeline)."
+      ],
+      "placeholders": [
+        "complainant_bank_and_branch",
+        "complainant_account_no",
+        "presentation_date",
+        "dishonour_date",
+        "dishonour_reason",
+        "return_memo_date",
+        "return_memo_receipt_date"
+      ],
+      "drafting_notes": "Numbered Paragraph 3."
+    },
+    {
+      "id": "para_4_statutory_demand_notice",
+      "order": 7,
+      "title": "Paragraph 4 — Statutory Demand Notice u/s 138(b)",
+      "required": true,
+      "must_contain": [
+        "Date of legal demand notice",
+        "Mode of dispatch (Registered Post AD / Speed Post / Courier / Email)",
+        "Demand made for payment of the dishonoured cheque amount within 15 days of receipt",
+        "Date of delivery/service, or date and postal endorsement of refusal/unclaimed/return",
+        "Whether any reply was sent by the accused (if yes, date and brief denial)"
+      ],
+      "mandatory_averments": [
+        "Aver that the written demand notice under clause (b) of the proviso to Section 138 NI Act was sent within 30 days of receipt of information from the bank regarding dishonour.",
+        "Aver valid service or deemed service (e.g., refusal/unclaimed at correct address) with proof of dispatch and delivery."
+      ],
+      "placeholders": [
+        "notice_date",
+        "notice_dispatch_mode",
+        "notice_service_or_refusal_date",
+        "postal_endorsement",
+        "accused_reply_details"
+      ],
+      "drafting_notes": "Numbered Paragraph 4."
+    },
+    {
+      "id": "para_5_non_payment_and_cause_of_action",
+      "order": 8,
+      "title": "Paragraph 5 — Failure to Pay & Cause of Action",
+      "required": true,
+      "must_contain": [
+        "Exact date on which the 15-day statutory cure period expired",
+        "Statement that the accused failed to pay the cheque amount within 15 days of receipt/deemed receipt",
+        "Exact date on which the cause of action arose (the day after the 15-day period expired)"
+      ],
+      "mandatory_averments": [
+        "Aver that despite expiry of 15 days from receipt of the statutory notice, the drawer failed to make payment of the cheque amount, completing the offence under Section 138 NI Act and giving rise to the cause of action on the next day."
+      ],
+      "placeholders": [
+        "fifteen_day_expiry_date",
+        "cause_of_action_date"
+      ],
+      "drafting_notes": "Numbered Paragraph 5."
+    },
+    {
+      "id": "para_6_vicarious_liability_sec_141",
+      "order": 9,
+      "title": "Paragraph 6 — Vicarious Liability of Directors / Partners u/s 141",
+      "required": false,
+      "condition": "accused_is_company_or_firm == true",
+      "must_contain": [
+        "Corporate/firm status of Accused No. 1",
+        "Specific role of each individual accused (Managing Director, Director, Partner, Authorised Signatory)"
+      ],
+      "mandatory_averments": [
+        "Expressly aver under Section 141 NI Act that Accused Nos. 2 onwards were, at the time the offence was committed, in charge of and responsible to the company/firm for the conduct of its business, specifying their role."
+      ],
+      "placeholders": [
+        "entity_accused_name",
+        "officer_accused_roles"
+      ],
+      "drafting_notes": "Mandatory whenever the drawer is a company, LLP, or partnership firm. Omit if drawer is an individual/sole proprietor."
+    },
+    {
+      "id": "para_7_territorial_jurisdiction",
+      "order": 10,
+      "title": "Paragraph 7 — Territorial Jurisdiction u/s 142(2)",
+      "required": true,
+      "must_contain": [
+        "Location of the branch of the complainant's bank where the cheque was delivered for collection through an account (Section 142(2)(a))",
+        "OR, if presented otherwise than through an account, location of the drawee bank branch where the drawer maintains the account (Section 142(2)(b))",
+        "Statement that the said bank branch falls within the local limits of this Hon'ble Court"
+      ],
+      "mandatory_averments": [
+        "Plead territorial jurisdiction strictly under Section 142(2) NI Act based on the complainant's collection bank branch (or drawee bank branch if presented over the counter)."
+      ],
+      "placeholders": [
+        "jurisdictional_bank_branch_location"
+      ],
+      "drafting_notes": "Numbered paragraph."
+    },
+    {
+      "id": "para_8_limitation",
+      "order": 11,
+      "title": "Paragraph 8 — Limitation u/s 142(1)(b)",
+      "required": true,
+      "must_contain": [
+        "Statement that the complaint is filed within one month of the date on which the cause of action arose",
+        "If delayed beyond one month: statement of sufficient cause for condonation of delay under proviso to Section 142(1)(b)"
+      ],
+      "mandatory_averments": [
+        "Aver that the complaint is filed within the statutory limitation period of one month from the accrual of cause of action under Section 142(1)(b) NI Act (or plead sufficient cause for delay condonation)."
+      ],
+      "placeholders": [
+        "delay_condonation_grounds"
+      ],
+      "drafting_notes": "Numbered paragraph."
+    },
+    {
+      "id": "para_9_presumptions_and_non_duplication",
+      "order": 12,
+      "title": "Paragraph 9 — Statutory Presumptions & No Prior Complaint",
+      "required": true,
+      "must_contain": [
+        "Invocation of statutory presumptions under Sections 118 and 139 NI Act",
+        "Declaration that no other complaint has been filed by the complainant on the same cheque"
+      ],
+      "mandatory_averments": [
+        "Confirm that no other complaint or proceeding has been filed on the basis of the same dishonoured cheque."
+      ],
+      "placeholders": [],
+      "drafting_notes": "Numbered paragraph."
+    },
+    {
+      "id": "prayer",
+      "order": 13,
+      "title": "Prayer",
+      "required": true,
+      "must_contain": [
+        "(a) Take cognizance of the offence u/s 138 r/w 142 NI Act and issue process/summons against the accused",
+        "(b) Try (summarily u/s 143 NI Act) and punish the accused in accordance with law",
+        "(c) Direct payment of compensation to the complainant u/s 395 BNSS (earlier s. 357 CrPC) and interim compensation up to 20% u/s 143A NI Act",
+        "(d) Grant any other relief deemed fit and proper by the Court"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [],
+      "drafting_notes": "Lettered sub-clauses (a) to (d)."
+    },
+    {
+      "id": "signature_and_counsel_block",
+      "order": 14,
+      "title": "Signature & Counsel Block",
+      "required": true,
+      "must_contain": [
+        "Place and Date",
+        "Signature and name of Complainant / Authorised Representative",
+        "'Through' Advocate name, signature, and Bar Council Enrolment Number"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "filing_place",
+        "filing_date",
+        "complainant_signature_name",
+        "advocate_name",
+        "advocate_enrolment_no"
+      ],
+      "drafting_notes": "Place and Date on the left; Complainant and Advocate block on the right."
+    },
+    {
+      "id": "verification_affidavit",
+      "order": 15,
+      "title": "Verification Affidavit",
+      "required": true,
+      "must_contain": [
+        "Court title and Cause title repeated at top",
+        "Deponent particulars (Name, parentage, age, address, capacity/competence)",
+        "Paragraph 1: Competence to swear affidavit (complainant or authorised representative with personal knowledge)",
+        "Paragraph 2: Affirmation that contents of paragraphs 1 to N of the complaint are true and correct and documents are true copies of originals",
+        "Deponent signature",
+        "Verification clause with place, date, and Deponent signature"
+      ],
+      "mandatory_averments": [
+        "Verify that contents of the complaint are true and correct to the deponent's knowledge and nothing material has been concealed therefrom."
+      ],
+      "placeholders": [
+        "deponent_name",
+        "deponent_parentage",
+        "deponent_age",
+        "deponent_address",
+        "verification_place",
+        "verification_date"
+      ],
+      "drafting_notes": "Sworn affidavit accompanying the complaint."
+    }
+  ],
+  "accompanying_filings": [
+    {
+      "id": "index",
+      "title": "Index",
+      "required": false,
+      "condition": "required_by_local_court_practice == true",
+      "must_contain": [
+        "Serial number, particulars of documents/pleadings in the filing pack, and page numbers"
+      ]
+    },
+    {
+      "id": "list_of_documents",
+      "title": "List of Documents",
+      "required": true,
+      "must_contain": [
+        "Original dishonoured cheque",
+        "Original bank return memo",
+        "Copy of statutory demand notice u/s 138(b)",
+        "Original postal receipt(s), tracking report, AD card, or returned envelope",
+        "Reply to legal notice (if any)",
+        "Proof of underlying debt/liability (invoice, agreement, ledger, loan document)",
+        "Board Resolution / Authority Letter / Power of Attorney (if complainant is a company or firm)"
+      ]
+    },
+    {
+      "id": "list_of_witnesses",
+      "title": "List of Witnesses",
+      "required": true,
+      "must_contain": [
+        "Complainant / Authorised Representative",
+        "Concerned Bank Official(s) (Complainant's bank and/or Drawee bank)",
+        "Concerned Postal Official (to prove service/refusal if disputed)"
+      ]
+    },
+    {
+      "id": "evidence_affidavit_sec_145",
+      "title": "Pre-Summoning Evidence by Way of Affidavit (u/s 145 NI Act)",
+      "required": true,
+      "must_contain": [
+        "Sworn examination-in-chief of complainant/AR mirroring complaint facts and exhibiting all listed documents",
+        "Verification clause"
+      ]
+    },
+    {
+      "id": "vakalatnama",
+      "title": "Vakalatnama",
+      "required": true,
+      "must_contain": [
+        "Duly executed authority in favour of the appearing Advocate(s)"
+      ]
+    }
+  ]
+}

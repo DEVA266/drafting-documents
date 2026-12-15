@@ -1,0 +1,310 @@
+{
+  "doc_type": "regular_bail_application",
+  "display_name": "Regular Bail Application",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 (Sections 479, 480, 483, 486; formerly Sections 436A, 437, 439, 441A CrPC)",
+    "Bharatiya Nyaya Sanhita, 2023 / Indian Penal Code, 1860 (applicable substantive offence sections)"
+  ],
+  "variants": [
+    "magistrate_court_sec_480_bnss",
+    "sessions_court_sec_483_bnss",
+    "high_court_sec_483_bnss"
+  ],
+  "reference_sources": [
+    {
+      "id": "rba_01",
+      "title": "Regular Bail Application under Section 480 / 483 BNSS (Magistrate & Sessions)",
+      "url": "https://getnyay.in/templates/bail-application-en"
+    },
+    {
+      "id": "rba_02",
+      "title": "Official Court Bail Bond & Surety Affidavit (Form No. 45)",
+      "url": "https://ecourts.gov.in/ecourts_home/forms/Form%20No%2045%20Bail%20Bond_0.pdf"
+    },
+    {
+      "id": "rba_03",
+      "title": "Court Registry Bail Application Particulars & Metadata Pro-Forma",
+      "url": "https://ltac.lloydlawcollege.edu.in/pdf/bail-performa.pdf"
+    },
+    {
+      "id": "rba_04",
+      "title": "Sessions Court Regular Bail Petition (Section 439 CrPC / 483 BNSS Equivalent)",
+      "url": "https://www.scribd.com/document/633439495/bail-petition-for-DISTRICT-COURT-439-REGULAR"
+    },
+    {
+      "id": "rba_05",
+      "title": "Magistrate Court Regular Bail Application (Section 437 CrPC / 480 BNSS Equivalent)",
+      "url": "https://lawrato.com/legal-documents/criminal-legal-forms/bail-application-format-78"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "court_and_case_header",
+      "order": 1,
+      "title": "Court Title & Application Number",
+      "required": true,
+      "must_contain": [
+        "Court designation (Judicial Magistrate First Class / Metropolitan Magistrate u/s 480 BNSS, or Court of Session / High Court u/s 483 BNSS) and place",
+        "Bail Application No. / Case No. and Year (blank if not yet allotted)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "court_designation",
+        "court_place",
+        "bail_application_no",
+        "application_year"
+      ],
+      "drafting_notes": "Centered court heading matching the remand papers."
+    },
+    {
+      "id": "memo_of_parties_and_fir_particulars",
+      "order": 2,
+      "title": "Cause Title & FIR Particulars",
+      "required": true,
+      "must_contain": [
+        "Applicant's full name and custody status ('... Applicant (in custody)')",
+        "'VERSUS' / 'Vs.' separator",
+        "Respondent: 'The State (through SHO, [Police Station])'",
+        "FIR Number and Date",
+        "Police Station",
+        "Offence sections (as in FIR and any sections added subsequently)",
+        "Date of arrest / in custody since"
+      ],
+      "mandatory_averments": [
+        "State exact FIR number, date, Police Station, and all invoked statutory sections."
+      ],
+      "placeholders": [
+        "applicant_name",
+        "police_station",
+        "fir_number",
+        "fir_date",
+        "offence_sections",
+        "date_of_arrest"
+      ],
+      "drafting_notes": "Keep FIR details clearly visible below or beside the cause title."
+    },
+    {
+      "id": "application_heading_and_opening",
+      "order": 3,
+      "title": "Application Heading & Formal Opening",
+      "required": true,
+      "must_contain": [
+        "Title: 'APPLICATION FOR REGULAR BAIL UNDER SECTION 480 / 483 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023' (or corresponding CrPC section for pre-July 2024 cases)",
+        "Formal respectful opening ('The applicant most respectfully submits as under:')"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "statutory_provision"
+      ],
+      "drafting_notes": "Use Section 480 BNSS for Magistrate Court and Section 483 BNSS for Sessions Court or High Court."
+    },
+    {
+      "id": "para_1_applicant_and_custody_details",
+      "order": 4,
+      "title": "Paragraph 1 — Applicant Particulars, Arrest & Custody Status",
+      "required": true,
+      "must_contain": [
+        "Applicant's full name, father's/mother's/spouse's name, age, occupation, and permanent residential address",
+        "Date of arrest and current place of judicial custody (e.g., prison name)",
+        "Stage of investigation (whether charge-sheet / police report has been filed or is pending)"
+      ],
+      "mandatory_averments": [
+        "Establish that the applicant is in custody in connection with the specified FIR."
+      ],
+      "placeholders": [
+        "applicant_name",
+        "applicant_parent_or_spouse_name",
+        "applicant_age",
+        "applicant_occupation",
+        "applicant_address",
+        "custody_location",
+        "chargesheet_status"
+      ],
+      "drafting_notes": "Numbered Paragraph 1."
+    },
+    {
+      "id": "para_2_prior_bail_history_and_antecedents",
+      "order": 5,
+      "title": "Paragraph 2 — Prior Bail History & Criminal Antecedents",
+      "required": true,
+      "must_contain": [
+        "Disclosure of whether this is the first regular bail application or whether any earlier bail application (regular/interim/anticipatory) was filed, dismissed, or withdrawn (with court, date, and order details)",
+        "Disclosure of clean antecedents or particulars and status of any other criminal cases pending against the applicant"
+      ],
+      "mandatory_averments": [
+        "Make full and candid disclosure of all prior bail applications in the same FIR (including co-accused orders where relevant) and any other pending cases."
+      ],
+      "placeholders": [
+        "is_first_bail_application",
+        "prior_bail_orders_particulars",
+        "other_cases_or_clean_antecedents"
+      ],
+      "drafting_notes": "Mandatory for court registry scrutiny; attach copies of earlier bail orders if any."
+    },
+    {
+      "id": "para_3_facts_and_grounds_for_bail",
+      "order": 6,
+      "title": "Paragraph 3 — Brief Facts & Grounds for Bail",
+      "required": true,
+      "must_contain": [
+        "Concise narration of prosecution allegations and defence version (e.g., false implication, civil dispute, lack of prima facie case)",
+        "Non-requirement of custodial interrogation or further recovery from the applicant",
+        "Cooperation with investigation",
+        "Deep roots in society (settled home, family, employment) establishing no flight risk",
+        "Duration of custody already undergone (including Section 479 BNSS undertrial threshold if applicable)",
+        "Special statutory grounds under proviso to Section 480(1) BNSS (woman, sick, or infirm) if applicable",
+        "Public Prosecutor notice/hearing note if offence is punishable with death, life imprisonment, or 7+ years imprisonment"
+      ],
+      "mandatory_averments": [
+        "Aver that custodial interrogation is no longer required and no recovery remains to be effected at the applicant's instance.",
+        "Aver that the applicant has deep roots in society and there is no likelihood of absconding."
+      ],
+      "placeholders": [
+        "brief_facts_and_defence",
+        "custody_duration",
+        "roots_in_society_details",
+        "special_statutory_grounds",
+        "highest_punishment_category"
+      ],
+      "drafting_notes": "May be structured into numbered sub-paragraphs (a), (b), (c)... for clarity."
+    },
+    {
+      "id": "para_4_statutory_undertakings",
+      "order": 7,
+      "title": "Paragraph 4 — Mandatory Undertakings u/s 480(3) BNSS",
+      "required": true,
+      "must_contain": [
+        "Undertaking to attend Court in accordance with bond conditions on every date fixed",
+        "Undertaking not to commit an offence similar to the offence accused of",
+        "Undertaking not to directly or indirectly make any inducement, threat, or promise to any person acquainted with the facts, and not to tamper with evidence or influence witnesses",
+        "Undertaking not to leave India without prior permission of the Court",
+        "Undertaking to abide by any other condition imposed by the Court"
+      ],
+      "mandatory_averments": [
+        "Expressly plead all statutory conditions/undertakings mandated under Section 480(3) BNSS."
+      ],
+      "placeholders": [],
+      "drafting_notes": "Numbered paragraph."
+    },
+    {
+      "id": "para_5_bond_and_surety_readiness",
+      "order": 8,
+      "title": "Paragraph 5 — Readiness to Furnish Bail Bond & Surety",
+      "required": true,
+      "must_contain": [
+        "Statement that the applicant is ready and willing to execute a personal bond and furnish solvent surety/sureties to the satisfaction of the Court",
+        "Proposed surety name (if offered at application stage)"
+      ],
+      "mandatory_averments": [
+        "Affirm readiness to furnish bail bond with or without sureties as directed by the Court (note Section 486 BNSS declaration requirement for sureties)."
+      ],
+      "placeholders": [
+        "surety_name"
+      ],
+      "drafting_notes": "Numbered paragraph."
+    },
+    {
+      "id": "prayer",
+      "order": 9,
+      "title": "Prayer",
+      "required": true,
+      "must_contain": [
+        "(i) Direct release of the applicant on regular bail in the specified FIR and Police Station on such terms and conditions as the Court deems fit",
+        "(ii) Pass any other order deemed just and proper in the interest of justice"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [],
+      "drafting_notes": "Formal prayer clause."
+    },
+    {
+      "id": "signature_and_counsel_block",
+      "order": 10,
+      "title": "Signature & Counsel Block",
+      "required": true,
+      "must_contain": [
+        "Place and Date",
+        "Signature/name of Applicant (or relative/pairokar on behalf of applicant in custody)",
+        "'Through' Advocate name, signature, Enrolment No., and Chamber/Office address"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "filing_place",
+        "filing_date",
+        "applicant_or_pairokar_name",
+        "advocate_name",
+        "advocate_enrolment_no",
+        "advocate_chamber_address"
+      ],
+      "drafting_notes": "Place/Date on left; Applicant/Through Counsel on right."
+    },
+    {
+      "id": "verification_or_affidavit",
+      "order": 11,
+      "title": "Verification / Supporting Affidavit",
+      "required": true,
+      "must_contain": [
+        "Statement by the applicant or pairokar/relative that the facts stated in the application are true to knowledge and belief",
+        "Place, Date, and Signature of Deponent/Applicant"
+      ],
+      "mandatory_averments": [
+        "Verify truth of facts and non-concealment of prior bail applications."
+      ],
+      "placeholders": [
+        "verification_place",
+        "verification_date",
+        "deponent_name"
+      ],
+      "drafting_notes": "In Sessions/High Court practice, a separate supporting affidavit of the pairokar/relative is standard when the accused is in custody."
+    }
+  ],
+  "accompanying_filings": [
+    {
+      "id": "registry_bail_proforma",
+      "title": "Court Registry Bail Particulars Pro-Forma",
+      "required": true,
+      "must_contain": [
+        "Criminal Branch / Bail section classification",
+        "Provision (u/s 480 or 483 BNSS / 437 or 439 CrPC)",
+        "FIR No., Date, Police Station, Offences in FIR & added subsequently",
+        "Date of arrest, Next Date of Hearing (DOH), and Name of Trial Court",
+        "Interim bail availed (if any)",
+        "Particulars of earlier orders by Sessions Court / High Court and co-accused bail applications",
+        "Other pending cases against applicant & status",
+        "Particulars of co-accused yet to be arrested/recovered"
+      ]
+    },
+    {
+      "id": "supporting_documents",
+      "title": "Annexures & Supporting Documents",
+      "required": true,
+      "must_contain": [
+        "Copy of FIR",
+        "Copy of Arrest Memo and Remand Order(s)",
+        "Copy of Charge-sheet / Police Report (if filed)",
+        "True copies of earlier bail orders (if any)",
+        "Jail Custody Certificate",
+        "Medical records / identity / employment proof (if relied upon)"
+      ]
+    },
+    {
+      "id": "vakalatnama",
+      "title": "Vakalatnama",
+      "required": true,
+      "must_contain": [
+        "Duly executed authority in favour of appearing Advocate(s)"
+      ]
+    },
+    {
+      "id": "post_grant_bail_bond_form_45",
+      "title": "Post-Grant Bail Bond & Surety Solvency Affidavit (Form No. 45)",
+      "required": false,
+      "condition": "filed_upon_bail_grant == true",
+      "must_contain": [
+        "Statutory Form No. 45 Bail Bond executed by accused and surety",
+        "Surety identity, address, and solvency/means proof (property/salary papers)",
+        "Surety declaration under Section 486 BNSS stating number of persons already stood surety for"
+      ]
+    }
+  ]
+}
