@@ -1,0 +1,237 @@
+{
+  "doc_type": "legal_notice",
+  "category": "cheque_bounce",
+  "display_name": "Legal Notice — Cheque Bounce (Section 138 NI Act)",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Negotiable Instruments Act, 1881 (Sections 138, 141, 142, 143–147)"
+  ],
+  "reference_sources": [
+    {
+      "id": "ln_cb_01",
+      "title": "Advocates Club — Cheque Bounce Legal Demand Notice",
+      "url": "https://advocatesclub.in/legal-drafts-samples/cheque-bounce/legal-demand-notice/"
+    },
+    {
+      "id": "ln_cb_02",
+      "title": "Vakiltech — Legal Notice Format India (Cheque Bounce)",
+      "url": "https://vakiltech.in/blogs/legal-notice-format-india#cheque-bounce-format",
+      "local_file": "corpus/PDF-sources/cheque-bounce/ln_cb_02_vakiltech.pdf"
+    },
+    {
+      "id": "ln_cb_03",
+      "title": "LawCentral — Cheque Bounce Legal Notice",
+      "url": "https://lawcentral.ai/legal-notice",
+      "local_file": "corpus/PDF-sources/cheque-bounce/ln_cb_03_lawcentral.pdf"
+    },
+    {
+      "id": "ln_cb_04",
+      "title": "GetNyay — Cheque Bounce Notice (Section 138 Format & Guide)",
+      "url": "https://getnyay.in/cheque-bounce-notice"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "advocate_letterhead_and_ref",
+      "order": 1,
+      "title": "Advocate Letterhead & Reference Number",
+      "required": true,
+      "must_contain": [
+        "Advocate full name and Bar Council Enrolment Number",
+        "Office/chamber address, phone, and email",
+        "Reference number (if maintained)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_name",
+        "advocate_enrolment_no",
+        "advocate_address",
+        "advocate_phone",
+        "advocate_email",
+        "reference_no"
+      ]
+    },
+    {
+      "id": "date_and_mode_of_dispatch",
+      "order": 2,
+      "title": "Date & Mode of Dispatch",
+      "required": true,
+      "must_contain": [
+        "Date of issuance of notice",
+        "Mode of dispatch (Registered Post AD / Speed Post / Courier / Email / WhatsApp)"
+      ],
+      "mandatory_averments": [
+        "Notice must be dispatched within 30 days of receipt of the bank return memo/information regarding dishonour under Section 138(b) NI Act."
+      ],
+      "placeholders": [
+        "notice_date",
+        "mode_of_dispatch"
+      ]
+    },
+    {
+      "id": "addressee_block",
+      "order": 3,
+      "title": "Addressee Details (Drawer / Company & Signatory)",
+      "required": true,
+      "must_contain": [
+        "Full name of the drawer of the cheque (and if company/firm, Noticee No. 1 Company/Firm + Noticee No. 2 Managing Director/Authorised Signatory)",
+        "Complete postal address with PIN code (and mobile/email if available)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "addressee_name",
+        "addressee_designation_if_entity",
+        "addressee_full_address",
+        "addressee_email_or_phone"
+      ]
+    },
+    {
+      "id": "subject_line",
+      "order": 4,
+      "title": "Subject Line",
+      "required": true,
+      "must_contain": [
+        "Reference to 'Statutory Notice under Section 138 of the Negotiable Instruments Act, 1881'",
+        "Dishonoured cheque number and date"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "cheque_number",
+        "cheque_date"
+      ]
+    },
+    {
+      "id": "salutation_and_instruction_opening",
+      "order": 5,
+      "title": "Salutation & Client Instruction Opening",
+      "required": true,
+      "must_contain": [
+        "Salutation ('Sir/Madam,')",
+        "Statement that notice is issued under instructions from and on behalf of the client (payee/holder in due course)",
+        "Client's full name, entity status / authorised representative details (if company/firm), and address"
+      ],
+      "mandatory_averments": [
+        "Identify the client as payee/holder in due course giving instructions to issue the statutory notice."
+      ],
+      "placeholders": [
+        "client_name",
+        "client_address",
+        "client_ar_details"
+      ]
+    },
+    {
+      "id": "para_1_liability_and_cheque_issuance",
+      "order": 6,
+      "title": "Paragraph 1 — Legally Enforceable Debt & Cheque Issuance",
+      "required": true,
+      "must_contain": [
+        "Underlying transaction / legally enforceable debt or liability (invoice, loan, agreement, etc.)",
+        "Cheque Number, Date, Amount (in figures and words), Drawee Bank and Branch",
+        "If drawer is a company/firm: averment of signatory/director role under Section 141 NI Act"
+      ],
+      "mandatory_averments": [
+        "Expressly state that the cheque was issued towards discharge (in whole or in part) of a legally enforceable debt or liability."
+      ],
+      "placeholders": [
+        "underlying_debt_description",
+        "cheque_number",
+        "cheque_date",
+        "cheque_amount",
+        "drawee_bank_and_branch",
+        "signatory_and_s141_role"
+      ]
+    },
+    {
+      "id": "para_2_presentation_and_dishonour",
+      "order": 7,
+      "title": "Paragraph 2 — Presentation & Dishonour of Cheque",
+      "required": true,
+      "must_contain": [
+        "Date of presentation of cheque for encashment and payee's bank/branch",
+        "Date of return/dishonour",
+        "Exact reason for dishonour from the Bank Return Memo (e.g., 'Funds Insufficient', 'Exceeds Arrangement', 'Account Closed', 'Payment Stopped by Drawer')",
+        "Date of receipt of the Bank Return Memo / intimation by the client"
+      ],
+      "mandatory_averments": [
+        "Aver that the cheque was presented within its validity period.",
+        "State the exact date of receipt of the bank return memo to establish the 30-day statutory notice timeline."
+      ],
+      "placeholders": [
+        "presentation_date",
+        "payee_bank_and_branch",
+        "return_date",
+        "dishonour_reason",
+        "return_memo_receipt_date"
+      ]
+    },
+    {
+      "id": "para_3_legal_basis",
+      "order": 8,
+      "title": "Paragraph 3 — Statutory Legal Basis",
+      "required": true,
+      "must_contain": [
+        "Reference to Section 138 of the Negotiable Instruments Act, 1881 (and Sections 141/142 where applicable)",
+        "Statement that notice is issued within 30 days of receipt of return memo under Section 138(b)",
+        "Statutory penalty warning (imprisonment up to 2 years or fine up to twice the cheque amount, or both)"
+      ],
+      "mandatory_averments": [
+        "State that dishonour of the cheque constitutes an offence punishable under Section 138 NI Act."
+      ],
+      "placeholders": []
+    },
+    {
+      "id": "para_4_statutory_demand",
+      "order": 9,
+      "title": "Paragraph 4 — Statutory 15-Day Demand",
+      "required": true,
+      "must_contain": [
+        "Unambiguous demand for payment of the exact cheque amount (plus optional bank charges/interest)",
+        "Strict statutory compliance period: within 15 (fifteen) days from the date of receipt of the notice",
+        "Accepted payment modes (e.g., Demand Draft / RTGS / NEFT)"
+      ],
+      "mandatory_averments": [
+        "Demand payment of the exact dishonoured cheque amount within 15 days of receipt of the notice under Section 138(b)-(c) NI Act."
+      ],
+      "placeholders": [
+        "cheque_amount",
+        "incidental_charges_or_interest",
+        "payment_mode_details"
+      ]
+    },
+    {
+      "id": "para_5_consequences",
+      "order": 10,
+      "title": "Paragraph 5 — Consequences of Non-Compliance",
+      "required": true,
+      "must_contain": [
+        "Warning of criminal complaint under Section 138 read with Section 142 NI Act before the competent Magistrate",
+        "Reservation of right to initiate civil recovery proceedings at addressee's risk and cost without further notice"
+      ],
+      "mandatory_averments": [
+        "State that failure to pay within 15 days will compel filing of a criminal complaint u/s 138 r/w 142 NI Act at the addressee's risk as to costs and consequences."
+      ],
+      "placeholders": []
+    },
+    {
+      "id": "office_record_and_signature",
+      "order": 11,
+      "title": "Office Record Retention & Advocate Signature",
+      "required": true,
+      "must_contain": [
+        "Reservation of rights / without prejudice clause and office record retention statement",
+        "Complimentary close ('Yours faithfully,')",
+        "Advocate signature, name, seal, and 'Counsel for [Client Full Name]'"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_signature",
+        "advocate_name",
+        "client_name"
+      ]
+    }
+  ],
+  "enclosures": [
+    "Copy of the dishonoured cheque",
+    "Copy of the bank's return memo"
+  ]
+}

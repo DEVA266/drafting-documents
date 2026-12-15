@@ -1,0 +1,200 @@
+{
+  "doc_type": "legal_notice",
+  "category": "money_recovery",
+  "display_name": "Legal Notice — Money Recovery",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Indian Contract Act, 1872",
+    "Code of Civil Procedure, 1908 (Order XXXVII Summary Suit / Ordinary Recovery Suit)"
+  ],
+  "reference_sources": [
+    {
+      "id": "ln_mr_01",
+      "title": "Vakiltech — Money Recovery Legal Notice Format",
+      "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-money-recovery.webp"
+    },
+    {
+      "id": "ln_mr_02",
+      "title": "Scribd — Legal Notice for Breach of Contract / Money Recovery",
+      "url": "https://www.scribd.com/document/919977241/legal-notice-rugs"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "advocate_letterhead",
+      "order": 1,
+      "title": "Advocate Letterhead",
+      "required": true,
+      "must_contain": [
+        "Advocate full name, Bar Council Enrolment No., office address, phone, email"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_name",
+        "advocate_enrolment_no",
+        "advocate_address",
+        "advocate_phone",
+        "advocate_email"
+      ]
+    },
+    {
+      "id": "date_and_mode_of_dispatch",
+      "order": 2,
+      "title": "Date & Mode of Dispatch",
+      "required": true,
+      "must_contain": [
+        "Date of notice",
+        "Mode of dispatch (Registered Post AD / Speed Post)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "notice_date",
+        "mode_of_dispatch"
+      ]
+    },
+    {
+      "id": "addressee_block",
+      "order": 3,
+      "title": "Addressee Details",
+      "required": true,
+      "must_contain": [
+        "Full name of debtor / recipient",
+        "Complete postal address with PIN code"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "addressee_name",
+        "addressee_full_address"
+      ]
+    },
+    {
+      "id": "subject_line",
+      "order": 4,
+      "title": "Subject Line",
+      "required": true,
+      "must_contain": [
+        "Recovery amount and brief reason (loan / unpaid invoice / advance)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "recovery_amount",
+        "brief_reason"
+      ]
+    },
+    {
+      "id": "salutation_and_instruction_opening",
+      "order": 5,
+      "title": "Salutation & Client Instruction Opening",
+      "required": true,
+      "must_contain": [
+        "Salutation ('Sir/Madam,')",
+        "Instruction opening identifying client's full name and address"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "client_name",
+        "client_address"
+      ]
+    },
+    {
+      "id": "para_1_transaction_and_advancement",
+      "order": 6,
+      "title": "Paragraph 1 — Transaction / Debt Details",
+      "required": true,
+      "must_contain": [
+        "Exact amount advanced/owed, date, and mode of payment (bank transfer / NEFT / UPI / cheque / goods supplied)",
+        "Purpose of transaction and documentary proof (agreement / invoice / receipt)"
+      ],
+      "mandatory_averments": [
+        "Establish the legally enforceable debt with exact amount, date, and mode of transaction."
+      ],
+      "placeholders": [
+        "principal_amount",
+        "transaction_date",
+        "payment_mode",
+        "transaction_purpose"
+      ]
+    },
+    {
+      "id": "para_2_repayment_promise_and_default",
+      "order": 7,
+      "title": "Paragraph 2 — Repayment Assurance & Default",
+      "required": true,
+      "must_contain": [
+        "Agreed repayment date / due date",
+        "Dates of oral/written reminders and failure/neglect to repay"
+      ],
+      "mandatory_averments": [
+        "State that despite expiry of due date and repeated reminders, the addressee failed to repay."
+      ],
+      "placeholders": [
+        "repayment_due_date",
+        "reminder_dates"
+      ]
+    },
+    {
+      "id": "para_3_legal_basis",
+      "order": 8,
+      "title": "Paragraph 3 — Legal Basis",
+      "required": true,
+      "must_contain": [
+        "Statement that non-payment constitutes breach of legal and contractual obligation",
+        "Reference to Indian Contract Act, 1872 and other applicable laws"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "para_4_demand",
+      "order": 9,
+      "title": "Paragraph 4 — Demand for Principal & Interest",
+      "required": true,
+      "must_contain": [
+        "Demand for outstanding principal amount",
+        "Interest rate (% per annum) and start date until realisation",
+        "Compliance period (typically 15 days from receipt)"
+      ],
+      "mandatory_averments": [
+        "Specify exact principal sum, interest rate, and definite compliance timeframe."
+      ],
+      "placeholders": [
+        "principal_amount",
+        "interest_rate_percent",
+        "interest_start_date",
+        "compliance_timeframe_days"
+      ]
+    },
+    {
+      "id": "para_5_consequences",
+      "order": 10,
+      "title": "Paragraph 5 — Consequences of Non-Compliance",
+      "required": true,
+      "must_contain": [
+        "Institution of civil recovery proceedings including Summary Suit under Order XXXVII CPC (where applicable)",
+        "Risk, cost, and consequences borne by addressee without further notice"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "office_record_and_signature",
+      "order": 11,
+      "title": "Office Record Retention & Advocate Signature",
+      "required": true,
+      "must_contain": [
+        "Office copy retention statement",
+        "Complimentary close, Advocate signature, name, seal, and 'Counsel for [Client Full Name]'"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_signature",
+        "advocate_name",
+        "client_name"
+      ]
+    }
+  ],
+  "enclosures": [
+    "Copy of bank statement / transaction receipt",
+    "Copy of agreement / invoice / messages acknowledging the debt"
+  ]
+}

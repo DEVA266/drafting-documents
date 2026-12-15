@@ -1,0 +1,197 @@
+{
+  "doc_type": "legal_notice",
+  "category": "property_dispute",
+  "display_name": "Legal Notice — Property Dispute / Cease & Desist",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Transfer of Property Act, 1882",
+    "Specific Relief Act, 1963 (Declaration, Injunction, Possession)",
+    "Code of Civil Procedure, 1908"
+  ],
+  "reference_sources": [
+    {
+      "id": "ln_pd_01",
+      "title": "Scribd — Legal Notice for Land Encroachment",
+      "url": "https://www.scribd.com/document/835995000/Legal-Notice-Encroachment"
+    },
+    {
+      "id": "ln_pd_02",
+      "title": "LawCentral — Cease and Desist from Unlawful Interference in Property Rights",
+      "local_file": "corpus/PDF-sources/property-dispute/ln_pd_02_lawcentral.pdf"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "advocate_letterhead_and_ref",
+      "order": 1,
+      "title": "Advocate Letterhead & Reference Number",
+      "required": true,
+      "must_contain": [
+        "Advocate name, Enrolment No., address, phone, email",
+        "Reference number (if maintained)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_name",
+        "advocate_enrolment_no",
+        "advocate_address",
+        "reference_no"
+      ]
+    },
+    {
+      "id": "date_and_mode_of_dispatch",
+      "order": 2,
+      "title": "Date & Mode of Dispatch",
+      "required": true,
+      "must_contain": [
+        "Date of notice",
+        "Mode of dispatch (Registered Post with Acknowledgement Due)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "notice_date",
+        "mode_of_dispatch"
+      ]
+    },
+    {
+      "id": "addressee_block",
+      "order": 3,
+      "title": "Addressee Details",
+      "required": true,
+      "must_contain": [
+        "Full name of infringing/encroaching party",
+        "Complete postal address"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "addressee_name",
+        "addressee_full_address"
+      ]
+    },
+    {
+      "id": "subject_line",
+      "order": 4,
+      "title": "Subject Line",
+      "required": true,
+      "must_contain": [
+        "Cease and desist from unlawful interference / encroachment / unauthorised claim",
+        "Brief property identifier"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "property_identifier"
+      ]
+    },
+    {
+      "id": "salutation_and_instruction_opening",
+      "order": 5,
+      "title": "Salutation & Client Instruction Opening",
+      "required": true,
+      "must_contain": [
+        "Salutation and instruction opening naming the client"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "client_name",
+        "client_address"
+      ]
+    },
+    {
+      "id": "para_1_property_title_and_possession",
+      "order": 6,
+      "title": "Paragraph 1 — Property Description, Title & Lawful Possession",
+      "required": true,
+      "must_contain": [
+        "Full property schedule/address, survey/plot/flat number, boundaries/area",
+        "Basis of client's title/ownership and lawful possession (sale deed, gift deed, inheritance, revenue records)"
+      ],
+      "mandatory_averments": [
+        "Specifically identify the immovable property and establish the client's lawful title and peaceful possession."
+      ],
+      "placeholders": [
+        "property_address_and_schedule",
+        "title_document_details"
+      ]
+    },
+    {
+      "id": "para_2_interference_or_encroachment",
+      "order": 7,
+      "title": "Paragraph 2 — Acts of Unlawful Interference / Encroachment",
+      "required": true,
+      "must_contain": [
+        "Specific acts of trespass, encroachment, obstruction, or unauthorised claim with dates",
+        "Prior requests to cease interference and addressee's refusal/neglect",
+        "Infringement of client's legal rights and harm caused"
+      ],
+      "mandatory_averments": [
+        "Detail the specific acts of unlawful interference or encroachment and date(s) of occurrence."
+      ],
+      "placeholders": [
+        "interference_particulars",
+        "incident_dates",
+        "prior_request_dates"
+      ]
+    },
+    {
+      "id": "para_3_legal_basis",
+      "order": 8,
+      "title": "Paragraph 3 — Legal Basis",
+      "required": true,
+      "must_contain": [
+        "Violation of client's rights under the Transfer of Property Act, 1882 and Specific Relief Act, 1963",
+        "Characterisation of conduct as wrongful interference / trespass actionable under civil law"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "para_4_demand",
+      "order": 9,
+      "title": "Paragraph 4 — Cease & Desist Demand",
+      "required": true,
+      "must_contain": [
+        "Immediate demand to cease and desist from interfering with peaceful possession, ownership, and enjoyment",
+        "Demand to remove encroachment/obstruction (if any) and refrain from creating any third-party interest or encumbrance",
+        "Compliance timeframe (e.g., 15 days from receipt)"
+      ],
+      "mandatory_averments": [
+        "Demand immediate cessation of interference/encroachment and restraint from creating third-party rights within the stipulated timeframe."
+      ],
+      "placeholders": [
+        "compliance_timeframe_days"
+      ]
+    },
+    {
+      "id": "para_5_consequences",
+      "order": 10,
+      "title": "Paragraph 5 — Consequences of Non-Compliance",
+      "required": true,
+      "must_contain": [
+        "Civil proceedings for declaration of title/rights, permanent/mandatory injunction, recovery of possession, and damages",
+        "At addressee's risk, cost, and consequences"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "office_record_and_signature",
+      "order": 11,
+      "title": "Office Record Retention & Advocate Signature",
+      "required": true,
+      "must_contain": [
+        "Without prejudice & office record retention statement",
+        "Advocate signature, name, Bar Council Enrolment No., and address"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_signature",
+        "advocate_name",
+        "client_name"
+      ]
+    }
+  ],
+  "enclosures": [
+    "Copy of title deed / sale deed / revenue record (optional)",
+    "Site plan / photographs of encroachment (optional)"
+  ]
+}

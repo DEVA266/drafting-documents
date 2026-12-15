@@ -1,0 +1,188 @@
+{
+  "doc_type": "legal_notice",
+  "category": "defamation",
+  "display_name": "Legal Notice — Defamation",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Bharatiya Nyaya Sanhita, 2023 (Section 356; formerly Sections 499–500 IPC)",
+    "Civil Law of Torts (Defamation & Damages)"
+  ],
+  "reference_sources": [
+    {
+      "id": "ln_df_01",
+      "title": "Vakiltech — Defamation Legal Notice Format",
+      "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-defamation.webp"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "advocate_letterhead",
+      "order": 1,
+      "title": "Advocate Letterhead",
+      "required": true,
+      "must_contain": [
+        "Advocate full name, Bar Council Enrolment No., office address, phone, email"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_name",
+        "advocate_enrolment_no",
+        "advocate_address",
+        "advocate_phone",
+        "advocate_email"
+      ]
+    },
+    {
+      "id": "date_and_addressee",
+      "order": 2,
+      "title": "Date & Addressee Details",
+      "required": true,
+      "must_contain": [
+        "Date of notice",
+        "Full name of person/company and complete postal address with PIN code"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "notice_date",
+        "addressee_name",
+        "addressee_full_address"
+      ]
+    },
+    {
+      "id": "subject_line",
+      "order": 3,
+      "title": "Subject Line",
+      "required": true,
+      "must_contain": [
+        "Reference to 'Legal Notice for Defamation under Section 356 of the Bharatiya Nyaya Sanhita, 2023'"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "salutation_and_instruction_opening",
+      "order": 4,
+      "title": "Salutation & Client Instruction Opening",
+      "required": true,
+      "must_contain": [
+        "Salutation ('Sir/Madam,')",
+        "Client's full name, designation/occupation, and residential address"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "client_name",
+        "client_designation_or_occupation",
+        "client_address"
+      ]
+    },
+    {
+      "id": "para_1_defamatory_statement",
+      "order": 5,
+      "title": "Paragraph 1 — Exact Defamatory Statement & Medium",
+      "required": true,
+      "must_contain": [
+        "Date and medium/act of publication (social media post, article, spoken/written statement)",
+        "Exact verbatim quote of the false and defamatory statement"
+      ],
+      "mandatory_averments": [
+        "Quote the exact defamatory imputation verbatim and specify the date and medium of publication."
+      ],
+      "placeholders": [
+        "publication_date",
+        "publication_medium",
+        "exact_defamatory_quote"
+      ]
+    },
+    {
+      "id": "para_2_publication_and_falsity",
+      "order": 6,
+      "title": "Paragraph 2 — Publication to Third Parties & Falsity",
+      "required": true,
+      "must_contain": [
+        "Identification of third parties / audience / platform to whom the statement was published or accessible",
+        "Categoric denial stating the imputation is entirely false and without factual basis"
+      ],
+      "mandatory_averments": [
+        "Aver publication to third parties (essential ingredient of defamation) and falsity of the imputation."
+      ],
+      "placeholders": [
+        "third_party_audience_or_platform"
+      ]
+    },
+    {
+      "id": "para_3_reputational_harm",
+      "order": 7,
+      "title": "Paragraph 3 — Reputational Harm & Loss Caused",
+      "required": true,
+      "must_contain": [
+        "Specific harm caused to client's reputation, standing, business, or professional opportunities"
+      ],
+      "mandatory_averments": [
+        "Aver actual injury/lowering of reputation in the estimation of right-thinking members of society."
+      ],
+      "placeholders": [
+        "reputational_harm_examples"
+      ]
+    },
+    {
+      "id": "para_4_legal_basis",
+      "order": 8,
+      "title": "Paragraph 4 — Legal Basis",
+      "required": true,
+      "must_contain": [
+        "Offence of defamation punishable under Section 356 of the Bharatiya Nyaya Sanhita, 2023",
+        "Civil tort liability for damages"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "para_5_demand",
+      "order": 9,
+      "title": "Paragraph 5 — Retraction, Apology & Damages Demand",
+      "required": true,
+      "must_contain": [
+        "(a) Immediate removal/takedown of defamatory content from all platforms",
+        "(b) Unconditional written apology published in the same medium",
+        "(c) Payment of monetary damages",
+        "Compliance period (15 days from receipt)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "damages_amount",
+        "compliance_timeframe_days"
+      ]
+    },
+    {
+      "id": "para_6_consequences",
+      "order": 10,
+      "title": "Paragraph 6 — Consequences of Non-Compliance",
+      "required": true,
+      "must_contain": [
+        "Criminal complaint under Section 356 BNS, 2023",
+        "Civil suit for damages and injunction at addressee's risk and cost without further notice"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "office_record_and_signature",
+      "order": 11,
+      "title": "Office Record Retention & Advocate Signature",
+      "required": true,
+      "must_contain": [
+        "Office copy retention statement",
+        "Advocate signature, name, seal, and 'Counsel for [Client Full Name]'"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_signature",
+        "advocate_name",
+        "client_name"
+      ]
+    }
+  ],
+  "enclosures": [
+    "Screenshots / copies / recordings of the defamatory content with dates and URLs"
+  ]
+}

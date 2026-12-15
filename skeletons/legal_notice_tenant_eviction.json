@@ -1,0 +1,222 @@
+{
+  "doc_type": "legal_notice",
+  "category": "tenant_eviction",
+  "display_name": "Legal Notice — Tenant Eviction / Termination of Tenancy",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Transfer of Property Act, 1882 (Section 106, Section 111)",
+    "Applicable State Rent Control Act (where premises are covered)"
+  ],
+  "reference_sources": [
+    {
+      "id": "ln_te_01",
+      "title": "Scribd — Notice of Ejectment of Tenant",
+      "url": "https://www.scribd.com/document/455671759/NOTICE-OF-EJECTMENT-OF-TENANT#page=2"
+    },
+    {
+      "id": "ln_te_02",
+      "title": "LawCentral — Eviction/Vacation of Premises Notice",
+      "local_file": "corpus/PDF-sources/tenant-eviction/ln_te_02_lawcentral.pdf"
+    },
+    {
+      "id": "ln_te_03",
+      "title": "Vakiltech — Tenant Eviction Legal Notice Format",
+      "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-tenant-eviction.webp"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "advocate_letterhead_and_ref",
+      "order": 1,
+      "title": "Advocate Letterhead & Reference Number",
+      "required": true,
+      "must_contain": [
+        "Advocate full name, Bar Council Enrolment No., office address, phone, email",
+        "Reference number (if maintained)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_name",
+        "advocate_enrolment_no",
+        "advocate_address",
+        "advocate_phone",
+        "advocate_email",
+        "reference_no"
+      ]
+    },
+    {
+      "id": "date_and_mode_of_dispatch",
+      "order": 2,
+      "title": "Date & Mode of Dispatch",
+      "required": true,
+      "must_contain": [
+        "Date of notice",
+        "Mode of dispatch (Registered Post with Acknowledgement Due / Speed Post)"
+      ],
+      "mandatory_averments": [
+        "Serve by Registered Post / prescribed mode under Section 106(4) of the Transfer of Property Act, 1882."
+      ],
+      "placeholders": [
+        "notice_date",
+        "mode_of_dispatch"
+      ]
+    },
+    {
+      "id": "addressee_block",
+      "order": 3,
+      "title": "Addressee Details (Tenant)",
+      "required": true,
+      "must_contain": [
+        "Full name of the tenant",
+        "Complete address of the tenanted premises with PIN code"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "tenant_name",
+        "tenanted_premises_address"
+      ]
+    },
+    {
+      "id": "subject_line",
+      "order": 4,
+      "title": "Subject Line",
+      "required": true,
+      "must_contain": [
+        "Termination of tenancy, eviction/vacation of premises, and recovery of rent arrears (if any)",
+        "Property address"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "property_address"
+      ]
+    },
+    {
+      "id": "salutation_and_instruction_opening",
+      "order": 5,
+      "title": "Salutation & Landlord Instruction Opening",
+      "required": true,
+      "must_contain": [
+        "Salutation ('Sir/Madam,')",
+        "Statement of instructions on behalf of the landlord/lawful owner",
+        "Landlord's full name and full description/address of the tenanted premises"
+      ],
+      "mandatory_averments": [
+        "Establish the client as the lawful owner/landlord of the described premises."
+      ],
+      "placeholders": [
+        "landlord_name",
+        "landlord_address",
+        "property_full_description"
+      ]
+    },
+    {
+      "id": "para_1_tenancy_terms",
+      "order": 6,
+      "title": "Paragraph 1 — Tenancy Agreement & Terms",
+      "required": true,
+      "must_contain": [
+        "Date and nature of Rental/Lease Agreement (written or oral, monthly or fixed-term)",
+        "Agreed monthly rent amount and due date",
+        "Purpose of tenancy (residential / commercial)"
+      ],
+      "mandatory_averments": [
+        "Establish the landlord-tenant relationship and agreed rent terms."
+      ],
+      "placeholders": [
+        "rental_agreement_date",
+        "monthly_rent_amount",
+        "rent_due_day",
+        "tenancy_purpose"
+      ]
+    },
+    {
+      "id": "para_2_breach_arrears_or_overstay",
+      "order": 7,
+      "title": "Paragraph 2 — Grounds for Eviction (Default / Expiry / Breach)",
+      "required": true,
+      "must_contain": [
+        "Particulars of rent arrears (number of months, period from-to, total outstanding amount) and unpaid utility/maintenance dues, if any",
+        "OR expiry/efflux of lease term and failure to vacate despite requests",
+        "OR other breach of tenancy covenants (e.g., sub-letting, nuisance, bona fide requirement)"
+      ],
+      "mandatory_averments": [
+        "State the specific breach, rent default period/amount, or lease expiry triggering termination."
+      ],
+      "placeholders": [
+        "default_months_count",
+        "arrears_period",
+        "total_arrears_amount",
+        "lease_expiry_date",
+        "other_breach_details"
+      ]
+    },
+    {
+      "id": "para_3_legal_basis_and_termination",
+      "order": 8,
+      "title": "Paragraph 3 — Statutory Termination u/s 106 TPA / Rent Control Act",
+      "required": true,
+      "must_contain": [
+        "Explicit notice terminating the tenancy upon expiry of the statutory notice period (15 days for month-to-month residential/other leases; 6 months for agricultural/manufacturing leases under Section 106 TPA, or as per agreement/State Rent Control Act)",
+        "Reference to Section 106 of the Transfer of Property Act, 1882 and/or applicable State Rent Control Act"
+      ],
+      "mandatory_averments": [
+        "Expressly terminate the tenancy with effect from the expiry of the statutory notice period from receipt of the notice under Section 106 TPA / applicable State tenancy law."
+      ],
+      "placeholders": [
+        "notice_period_days",
+        "applicable_state_rent_act"
+      ]
+    },
+    {
+      "id": "para_4_demand_vacate_and_pay",
+      "order": 9,
+      "title": "Paragraph 4 — Demand to Vacate & Clear Dues",
+      "required": true,
+      "must_contain": [
+        "(a) Pay all outstanding rent arrears, maintenance, and utility charges",
+        "(b) Quit, vacate, and hand over peaceful and vacant possession of the premises on expiry of the notice period"
+      ],
+      "mandatory_averments": [
+        "Call upon the tenant to vacate and hand over vacant and peaceful possession and clear all outstanding dues."
+      ],
+      "placeholders": [
+        "total_dues_amount",
+        "notice_period_days"
+      ]
+    },
+    {
+      "id": "para_5_consequences",
+      "order": 10,
+      "title": "Paragraph 5 — Consequences of Non-Compliance",
+      "required": true,
+      "must_contain": [
+        "Initiation of eviction proceedings before the competent Civil Court / Rent Controller",
+        "Claim for rent arrears, mesne profits / damages for unauthorised use and occupation, and interest at tenant's risk and cost"
+      ],
+      "mandatory_averments": [
+        "State that failure to vacate will render the tenant an unauthorised occupant liable for eviction, arrears, and mesne profits/damages."
+      ],
+      "placeholders": []
+    },
+    {
+      "id": "office_record_and_signature",
+      "order": 11,
+      "title": "Office Record Retention & Advocate Signature",
+      "required": true,
+      "must_contain": [
+        "Without prejudice & office record retention statement",
+        "Complimentary close, Advocate signature, name, seal, and 'Counsel for [Landlord Full Name]'"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_signature",
+        "advocate_name",
+        "landlord_name"
+      ]
+    }
+  ],
+  "enclosures": [
+    "Copy of the Rental / Lease Agreement",
+    "Statement of rent arrears and utility dues"
+  ]
+}

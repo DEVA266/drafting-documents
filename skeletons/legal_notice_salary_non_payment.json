@@ -1,0 +1,209 @@
+{
+  "doc_type": "legal_notice",
+  "category": "salary_non_payment",
+  "display_name": "Legal Notice — Salary Non-Payment & Employment Dues",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Code on Wages, 2019 (Section 17)",
+    "Industrial Relations Code, 2020 (where applicable)",
+    "Indian Contract Act, 1872",
+    "Code of Civil Procedure, 1908 (Order XXXVII Summary Suit)"
+  ],
+  "reference_sources": [
+    {
+      "id": "ln_sn_01",
+      "title": "Vakiltech — Unpaid Salary Legal Notice Format",
+      "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-unpaid-salary.webp"
+    },
+    {
+      "id": "ln_sn_02",
+      "title": "LawCentral — Recovery of Outstanding Salary and Employment Dues",
+      "local_file": "corpus/PDF-sources/salary-non-payment/ln_sn_02_lawcentral.pdf"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "advocate_letterhead_and_ref",
+      "order": 1,
+      "title": "Advocate Letterhead & Reference Number",
+      "required": true,
+      "must_contain": [
+        "Advocate full name, Bar Council Enrolment No., office address, phone, email"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_name",
+        "advocate_enrolment_no",
+        "advocate_address",
+        "advocate_phone",
+        "advocate_email"
+      ]
+    },
+    {
+      "id": "date_and_mode_of_dispatch",
+      "order": 2,
+      "title": "Date & Mode of Dispatch",
+      "required": true,
+      "must_contain": [
+        "Date of notice",
+        "Mode of dispatch (Registered Post AD / Speed Post / Email)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "notice_date",
+        "mode_of_dispatch"
+      ]
+    },
+    {
+      "id": "addressee_block",
+      "order": 3,
+      "title": "Addressee Details (Employer)",
+      "required": true,
+      "must_contain": [
+        "Name of Employer / Company",
+        "Registered office address with PIN code",
+        "Through Director / HR Head / Authorised Signatory"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "employer_name",
+        "employer_registered_address",
+        "employer_officer_designation"
+      ]
+    },
+    {
+      "id": "subject_line",
+      "order": 4,
+      "title": "Subject Line",
+      "required": true,
+      "must_contain": [
+        "Payment of unpaid salary and employment dues",
+        "Employee full name"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "employee_name"
+      ]
+    },
+    {
+      "id": "salutation_and_instruction_opening",
+      "order": 5,
+      "title": "Salutation & Employee Instruction Opening",
+      "required": true,
+      "must_contain": [
+        "Salutation ('Sir/Madam,')",
+        "Employee full name, designation, joining date, and last working date (if separated)"
+      ],
+      "mandatory_averments": [
+        "State employee's designation and exact tenure of employment."
+      ],
+      "placeholders": [
+        "employee_name",
+        "designation",
+        "joining_date",
+        "last_working_date"
+      ]
+    },
+    {
+      "id": "para_1_employment_and_remuneration",
+      "order": 6,
+      "title": "Paragraph 1 — Employment Terms & Agreed Salary",
+      "required": true,
+      "must_contain": [
+        "Agreed monthly salary/remuneration",
+        "Reference to appointment letter date and salary slips",
+        "Due performance of duties and responsibilities"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "monthly_salary",
+        "appointment_letter_date"
+      ]
+    },
+    {
+      "id": "para_2_unpaid_dues_and_reminders",
+      "order": 7,
+      "title": "Paragraph 2 — Unpaid Salary, Full & Final Settlement & Reminders",
+      "required": true,
+      "must_contain": [
+        "Unpaid salary period (from Month/Year to Month/Year) and exact unpaid amount",
+        "Full & final settlement dues (notice pay, leave encashment, incentives, reimbursements, gratuity if applicable) since date of separation",
+        "Dates of unanswered email/written follow-ups"
+      ],
+      "mandatory_averments": [
+        "Itemise the exact unpaid salary period, total outstanding dues, and follow-up reminders."
+      ],
+      "placeholders": [
+        "unpaid_salary_period",
+        "unpaid_salary_amount",
+        "full_and_final_dues_breakdown",
+        "separation_date",
+        "reminder_dates"
+      ]
+    },
+    {
+      "id": "para_3_legal_basis",
+      "order": 8,
+      "title": "Paragraph 3 — Statutory & Contractual Legal Basis",
+      "required": true,
+      "must_contain": [
+        "Violation of Section 17 of the Code on Wages, 2019 (timely payment of wages)",
+        "Breach of employment contract under Indian Contract Act, 1872"
+      ],
+      "mandatory_averments": [
+        "State that withholding earned wages beyond the statutory period under Section 17 of the Code on Wages, 2019 is illegal."
+      ],
+      "placeholders": []
+    },
+    {
+      "id": "para_4_demand",
+      "order": 9,
+      "title": "Paragraph 4 — Demand & Payment Mode",
+      "required": true,
+      "must_contain": [
+        "Total outstanding amount demanded plus interest (% p.a.) from respective due dates",
+        "Compliance timeframe (15 days from receipt)",
+        "Mode of payment (DD / RTGS / NEFT to designated bank account)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "total_outstanding_amount",
+        "interest_rate_percent",
+        "compliance_timeframe_days"
+      ]
+    },
+    {
+      "id": "para_5_consequences",
+      "order": 10,
+      "title": "Paragraph 5 — Consequences of Non-Compliance",
+      "required": true,
+      "must_contain": [
+        "Claim before the competent Authority under the Code on Wages, 2019",
+        "Proceedings under the Industrial Relations Code, 2020 or civil/summary suit (Order XXXVII CPC) for recovery at employer's risk and cost"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "office_record_and_signature",
+      "order": 11,
+      "title": "Office Record Retention & Advocate Signature",
+      "required": true,
+      "must_contain": [
+        "Without prejudice & office record retention statement",
+        "Advocate signature, name, seal, and 'Counsel for [Employee Full Name]'"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_signature",
+        "advocate_name",
+        "employee_name"
+      ]
+    }
+  ],
+  "enclosures": [
+    "Copy of appointment letter",
+    "Salary slips / bank statements",
+    "Copies of emails requesting payment"
+  ]
+}

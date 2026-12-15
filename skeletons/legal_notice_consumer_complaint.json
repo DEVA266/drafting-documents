@@ -1,0 +1,191 @@
+{
+  "doc_type": "legal_notice",
+  "category": "consumer_complaint",
+  "display_name": "Legal Notice — Consumer Complaint",
+  "jurisdiction": "India",
+  "applicable_statutes": [
+    "Consumer Protection Act, 2019"
+  ],
+  "reference_sources": [
+    {
+      "id": "ln_gn_01",
+      "title": "Vakiltech — Consumer Complaint Legal Notice Format",
+      "url": "https://vakiltech.in/legal-notice-formats/legal-notice-format-consumer-complaint.webp"
+    }
+  ],
+  "ordered_sections": [
+    {
+      "id": "advocate_letterhead",
+      "order": 1,
+      "title": "Advocate Letterhead",
+      "required": true,
+      "must_contain": [
+        "Advocate full name, Bar Council Enrolment No., office address, phone, email"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_name",
+        "advocate_enrolment_no",
+        "advocate_address",
+        "advocate_phone",
+        "advocate_email"
+      ]
+    },
+    {
+      "id": "date_and_addressee",
+      "order": 2,
+      "title": "Date & Addressee Details (Seller / Service Provider)",
+      "required": true,
+      "must_contain": [
+        "Date of notice",
+        "Company / Seller / Service Provider name and registered/corporate address with PIN code",
+        "Through Grievance Officer / Managing Director"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "notice_date",
+        "company_name",
+        "company_address",
+        "officer_designation"
+      ]
+    },
+    {
+      "id": "subject_line",
+      "order": 3,
+      "title": "Subject Line",
+      "required": true,
+      "must_contain": [
+        "Reference to Consumer Protection Act, 2019",
+        "Nature of grievance (Defective Product / Deficiency in Service / Unfair Trade Practice)",
+        "Order / Invoice Number"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "grievance_type",
+        "order_or_invoice_no"
+      ]
+    },
+    {
+      "id": "salutation_and_instruction_opening",
+      "order": 4,
+      "title": "Salutation & Consumer Instruction Opening",
+      "required": true,
+      "must_contain": [
+        "Salutation ('Sir/Madam,')",
+        "Consumer's full name and residential address"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "consumer_name",
+        "consumer_address"
+      ]
+    },
+    {
+      "id": "para_1_purchase_and_consideration",
+      "order": 5,
+      "title": "Paragraph 1 — Purchase / Service Details & Consideration",
+      "required": true,
+      "must_contain": [
+        "Product or service purchased, date of purchase, Order/Invoice No., and consideration paid"
+      ],
+      "mandatory_averments": [
+        "Establish that the client is a 'consumer' who paid consideration for goods/services under the Consumer Protection Act, 2019."
+      ],
+      "placeholders": [
+        "product_or_service",
+        "purchase_date",
+        "order_or_invoice_no",
+        "consideration_amount"
+      ]
+    },
+    {
+      "id": "para_2_defect_or_deficiency",
+      "order": 6,
+      "title": "Paragraph 2 — Defect in Goods / Deficiency in Service",
+      "required": true,
+      "must_contain": [
+        "Specific description of defect, damage, non-delivery, or deficiency in service"
+      ],
+      "mandatory_averments": [
+        "Describe the exact defect in goods or deficiency in service."
+      ],
+      "placeholders": [
+        "defect_or_deficiency_description"
+      ]
+    },
+    {
+      "id": "para_3_prior_complaint_unresolved",
+      "order": 7,
+      "title": "Paragraph 3 — Prior Customer Care Complaint",
+      "required": true,
+      "must_contain": [
+        "Date and Complaint/Ticket No. raised with customer care and non-resolution"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "complaint_date",
+        "complaint_ticket_no"
+      ]
+    },
+    {
+      "id": "para_4_legal_basis",
+      "order": 8,
+      "title": "Paragraph 4 — Legal Basis",
+      "required": true,
+      "must_contain": [
+        "Statement that the acts constitute a 'defect' in goods and/or 'deficiency' in service under the Consumer Protection Act, 2019"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "para_5_demand",
+      "order": 9,
+      "title": "Paragraph 5 — Specific Demand & Timeframe",
+      "required": true,
+      "must_contain": [
+        "(a) Refund of consideration / replacement of product / rectification of deficiency",
+        "(b) Compensation for loss, inconvenience, and mental agony",
+        "Compliance timeframe (typically 30 days from receipt)"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "refund_or_replacement_relief",
+        "compensation_amount",
+        "compliance_timeframe_days"
+      ]
+    },
+    {
+      "id": "para_6_consequences",
+      "order": 10,
+      "title": "Paragraph 6 — Consequences of Non-Compliance",
+      "required": true,
+      "must_contain": [
+        "Filing of consumer complaint before the District Consumer Disputes Redressal Commission under the Consumer Protection Act, 2019 at addressee's risk and cost"
+      ],
+      "mandatory_averments": [],
+      "placeholders": []
+    },
+    {
+      "id": "office_record_and_signature",
+      "order": 11,
+      "title": "Office Record Retention & Advocate Signature",
+      "required": true,
+      "must_contain": [
+        "Office copy retention statement",
+        "Advocate signature, name, seal, and 'Counsel for [Consumer Full Name]'"
+      ],
+      "mandatory_averments": [],
+      "placeholders": [
+        "advocate_signature",
+        "advocate_name",
+        "consumer_name"
+      ]
+    }
+  ],
+  "enclosures": [
+    "Copy of invoice / order confirmation",
+    "Photos of defect / proof of deficiency",
+    "Customer care complaint / ticket correspondence"
+  ]
+}
